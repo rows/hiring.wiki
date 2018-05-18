@@ -1,5 +1,7 @@
 # Intro
-Imagine a spreadsheet grid where each cell can also call an API or repeat a job. This is what we are building. Our product lets users create interactive web apps using the spreadsheet skills they already have. You can check us at dashdash.com.
+Imagine a spreadsheet grid where each cell can also call an API or repeat a job. This is what we are building. Our product lets users create interactive web apps using the spreadsheet skills they already have. You can check us at [dashdash.com](dashdash.com).
+
+We have also been on the news. You can find us on TechCrunch, VentureBeat, Observador [pt] and many other media!
 
 # Your responsibilities
 Your role is to team up with our engineers and build our services. You will be working on:
