@@ -42,7 +42,7 @@ We're looking for people who improve our team! Our ideal buddy is:
 * More to be added soon.
 
 # How-to
-Send the following information to us:
+Send the following information to [us](mailto:join@dashdash.com):
 1. Complete Linkedin link or CV pdf.
 2. GitHub and/ or other public repos link.
 3. Which position you want to apply to and why.
