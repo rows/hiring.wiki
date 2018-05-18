@@ -8,5 +8,5 @@ We are currently looking for:
 * 4x BE Engineer.
 * 4x BE Engineer (Senior).
 
-Share with your pro friends!
-Send any questions or comments to [us](join@dashdash.com)
+Share with your pro friends!  
+Send any questions or comments to [us](join@dashdash.com).
