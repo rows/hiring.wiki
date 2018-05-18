@@ -4,8 +4,8 @@ You can find job descriptions on the sidebar.
 
 We are currently looking for: 
 * 4x FE Engineer.
-* 4x Senior FE Engineer.
+* 4x FE Engineer (Senior).
 * 4x BE Engineer.
-* 4x Senior BE Engineer.
+* 4x BE Engineer (Senior).
 
 Share with your pro friends!
