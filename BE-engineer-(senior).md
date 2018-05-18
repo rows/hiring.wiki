@@ -3,7 +3,6 @@ Imagine a spreadsheet grid where each cell can also call an API or repeat a job.
 
 We have also been on the news. You can find us on TechCrunch, VentureBeat, Observador [pt] and many other media!
 
-
 # Your responsibilities
 Your role is to team up with our engineers and build our services. You will be working on:
 * Our core service that handles all the computations originated by the user inputs, users scheduled jobs and webhooks.
