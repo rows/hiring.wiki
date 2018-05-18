@@ -46,7 +46,7 @@ Send the following information to [us](mailto:join@dashdash.com):
    2. GitHub and/ or other public repos link.
    3. Which position you want to apply to and why.
    4. Email, phone contacts.
-   5. Also send 3 1-hour slots of availability in the next 3-5 days.
+   5. Also send three (3x) 1-hour slots of availability in the next 3-5 days.
 
 # Hiring process
 If you are available, the whole process can be completed in a week. 
