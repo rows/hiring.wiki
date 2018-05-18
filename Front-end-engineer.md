@@ -1,0 +1,49 @@
+# Intro
+Imagine a spreadsheet grid where each cell can also call an API or repeat a job. This is what we are building. Our product lets users create interactive web apps using the spreadsheet skills they already have. You can check us at dashdash.com.
+
+# Your responsibilities
+Your role is to team up with our engineers and build our single-page app. You will be working on:
+* an account dashboard where users manage apps and settings.
+* the editor where users manipulate a list of programmable cells that can do computing, including services and automation.
+* additional pages and features where we help users learn and extract the maximum value out of our core functionality and available integrations.
+
+# About you
+We're looking for people who improve our team! Our ideal buddy is:
+Motivated to solve complex challenges. We are building a platform that provides General Purpose Computing to the masses; this requires cooking up new solutions that handle millions of calculations.
+Professional and fun. We value commitment and the ability to stay optimistic and focused, especially in the face of difficult challenges or feedback. But we also find plenty of time to talk about The Big Lebowski.
+Focused on quality and usability. We hate alarms going off and features that are half-baked as much as you do. Come build a polished product with us!
+
+# Requirements
+* At least 3 years of work experience as a software engineer.
+* Fluent in design patterns and other Computer Science fundamentals.
+* Proficient in ECMAScript 2017.
+* Proficient in HTML5 & CSS3.
+* Experienced in SPAs (single-page apps).
+* Experienced in front-end frameworks like React or Angular (we use React).
+* Experienced in tests (writing unit tests, end-to-end tests).
+* Able communicator in English. Portuguese is optional but welcome.
+
+# Nice to have
+* GraphQL (with Apollo client).
+* HTML5 Canvas for fin-hypergrid library.
+* WebSockets (GraphQL over websockets).
+* Webpack, PostCSS, cssnext & CSS modules.
+* CSS Flexbox.
+* RxJS (some core modules).
+* GitHub (Open source and internal repos).
+
+# Compensation and Perks
+* Expected Annual Gross Salary Range: 33.000-42.000€.
+* Employee equity plan.
+* Plenty of beer and frequent ice-cream.
+* Liberal work-from-home policy.
+* Unlimited vacation policy.
+* More to be added soon.
+
+# Hiring process
+If you are available, the whole process can be completed in a week.
+* Review profile. We check your profile for basic fit with our job description.
+* Fit interview. You do an interview with a manager of the team. We will go deep on team fit and understand if we are the company for you. It's usually 1 hour.
+* Technical interview. You do one or two technical interviews with our engineering team; generally there will be one Front and one Back-end engineers in the meeting. These interviews last at least 2 hours and are pretty deep.
+* Final conversation. We will discuss the conditions with you.
+* Offer. We make you an offer. You join us!
