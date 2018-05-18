@@ -1,5 +1,5 @@
 # Intro
-Imagine a spreadsheet grid where each cell can also call an API or repeat a job. This is what we are building. Our product lets users create interactive web apps using the spreadsheet skills they already have. You can check us at [dashdash.com](dashdash.com).
+Imagine a spreadsheet grid where each cell can also call an API or repeat a job. This is what we are building. Our product lets users create interactive web apps using the spreadsheet skills they already have. You can check us at [dashdash.com](http://dashdash.com).
 
 We have also been on the news. You can find us on TechCrunch, VentureBeat, Observador [pt] and many other media!
 
