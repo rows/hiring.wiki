@@ -49,7 +49,7 @@ If you are available, the whole process can be completed in a week.
 * Offer. We make you an offer. You join us!
 
 # How-to
-* Send your information to [us](mailto:join@dashdash.com).
+Send your information to [us](mailto:join@dashdash.com).
    1. Complete Linkedin link or CV pdf.
    2. GitHub and/ or other public repos link.
    3. Which position you want to apply to and why.
