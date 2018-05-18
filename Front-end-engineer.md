@@ -9,9 +9,9 @@ Your role is to team up with our engineers and build our single-page app. You wi
 
 # About you
 We're looking for people who improve our team! Our ideal buddy is:
-Motivated to solve complex challenges. We are building a platform that provides General Purpose Computing to the masses; this requires cooking up new solutions that handle millions of calculations.
-Professional and fun. We value commitment and the ability to stay optimistic and focused, especially in the face of difficult challenges or feedback. But we also find plenty of time to talk about The Big Lebowski.
-Focused on quality and usability. We hate alarms going off and features that are half-baked as much as you do. Come build a polished product with us!
+* Motivated to solve complex challenges. We are building a platform that provides General Purpose Computing to the masses; this requires cooking up new solutions that handle millions of calculations.
+* Professional and fun. We value commitment and the ability to stay optimistic and focused, especially in the face of difficult challenges or feedback. But we also find plenty of time to talk about The Big Lebowski.
+* Focused on quality and usability. We hate alarms going off and features that are half-baked as much as you do. Come build a polished product with us!
 
 # Requirements
 * At least 3 years of work experience as a software engineer.
