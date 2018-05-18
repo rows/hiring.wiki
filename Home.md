@@ -1,6 +1,6 @@
 Welcome to the hiring wiki!
 
-You can find job descriptions on the sidebar.
+**You can find job descriptions on the sidebar >>>.**
 
 We are currently looking for: 
 * 4x FE Engineer.
@@ -9,3 +9,4 @@ We are currently looking for:
 * 4x BE Engineer (Senior).
 
 Share with your pro friends!
+Send any questions or comments to [us](join@dashdash.com)
