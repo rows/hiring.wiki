@@ -41,9 +41,16 @@ We're looking for people who improve our team! Our ideal buddy is:
 * More to be added soon.
 
 # Hiring process
-If you are available, the whole process can be completed in a week.
+If you are available, the whole process can be completed in a week. 
 * Review profile. We check your profile for basic fit with our job description.
 * Fit interview. You do an interview with a manager of the team. We will go deep on team fit and understand if we are the company for you. It's usually 1 hour.
 * Technical interview. You do one or two technical interviews with our engineering team; generally there will be one Front and one Back-end engineers in the meeting. These interviews last at least 2 hours and are pretty deep.
 * Final conversation. We will discuss the conditions with you.
 * Offer. We make you an offer. You join us!
+
+# How-to
+* Send your information to [us](mailto:join@dashdash.com).
+   1. Complete Linkedin link or CV pdf.
+   2. GitHub and/ or other public repos link.
+   3. Which position you want to apply to and why.
+   4. Email, phone contacts.
