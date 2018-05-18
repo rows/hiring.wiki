@@ -48,11 +48,3 @@ Send the following information to [us](mailto:join@dashdash.com):
 3. Which position you want to apply to and why.
 4. Email, phone contacts.
 5. Also send three (3x) 1-hour slots of availability in the next 3-5 days.
-
-# Hiring process
-If you are available, the whole process can be completed in a week.
-1. Review profile. We check your profile for basic fit with our job description.
-2. Fit interview. You do an interview with a manager of the team. We will go deep on team fit and understand if we are the company for you. It's usually 1 hour.
-3. Technical interview. You do one or two technical interviews with our engineering team; generally there will be one Front and one Back-end engineers in the meeting. These interviews last at least 2 hours and are pretty deep.
-4. Final conversation. We will discuss the conditions with you.
-5. Offer. We make you an offer. You join us!
