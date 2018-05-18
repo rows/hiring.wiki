@@ -2,7 +2,7 @@ Welcome to the hiring wiki!
 
 **You can find job descriptions on the sidebar >>>.**
 
-We are currently looking for: 
+We are currently looking for engineers to join our Porto, Portugal team: 
 * 4x FE Engineer.
 * 4x FE Engineer (Senior).
 * 4x BE Engineer.
