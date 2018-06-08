@@ -21,6 +21,7 @@ We're looking for people who improve our team! Our ideal buddy is:
 # Requirements
 * At least 6 years of work experience as a software engineer.
 * Fluent in design patterns and other Computer Science fundamentals.
+* Fluent in distributed systems fundamentals.
 * Proficient in the inner workings of the JVM.
 * Proficient with Java 8 streams and reactive programming.
 * Very experienced in the design of APIs that implement request-response protocols, i.e. REST, RPC.
