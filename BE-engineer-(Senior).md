@@ -25,7 +25,7 @@ We're looking for people who improve our team! Our ideal buddy is:
 * Proficient with Java 8 streams and reactive programming.
 * Very experienced in the design of APIs that implement request-response protocols, i.e. REST, RPC.
 * Very experienced in deployment tools and strategies.
-* Skilled in different areas like database handling, task automation, ssh-ing to machines to debug quirky * behaviors or hunting for oddities in metrics dashboards.
+* Skilled in different areas like database handling, task automation, ssh-ing to machines to debug quirky behaviors or hunting for oddities in metrics dashboards.
 * Able communicator in English. Portuguese is optional but welcome.
 
 # Nice to have
