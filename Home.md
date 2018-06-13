@@ -10,4 +10,4 @@ Open positions for our Porto (PT) office.
 
 
 Share with your pro friends!  
-Send any questions or comments to [us](join@dashdash.com).
+Send any questions or comments to [us](mailto:join@dashdash.com).
