@@ -48,7 +48,6 @@ We're looking for people who improve our team! Our ideal buddy is:
 * Plenty of beer and frequent ice-cream.
 * Liberal work-from-home policy.
 * Unlimited vacation policy.
-* More to be added soon.
 
 # How-to
 Send the following information to [us](mailto:join@dashdash.com):
