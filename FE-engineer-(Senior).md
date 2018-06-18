@@ -38,10 +38,10 @@ We're looking for people who improve our team! Our ideal buddy is:
 # Compensation and Perks
 * Expected Annual Gross Salary Range: 43.000-50.000€.
 * Employee equity plan.
+* Health Insurance for you and your family.
 * Plenty of beer and frequent ice-cream.
 * Liberal work-from-home policy.
 * Unlimited vacation policy.
-* More to be added soon.
 
 # How-to
 Send the following information to [us](mailto:join@dashdash.com):
