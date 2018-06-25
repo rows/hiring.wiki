@@ -17,7 +17,7 @@ We're looking for people who improve our team! Our ideal buddy is:
 
 # Requirements
 * At least 3 years of work experience as a Product Manager.
-* At least 5 years of work in the tech space, as a PM, engineer, founder, etc. 
+* At least 5 years of work experience in the tech space, as a PM, engineer, founder, etc. 
 * Very knowledgeable about the dashdash product and our industry.
 * Proficient in understanding the impact of businesses models in a product.
 * Accomplished in adding clear value to a product.
