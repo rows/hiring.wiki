@@ -7,6 +7,7 @@ Open positions for our Porto (PT) office.
 * 4x **BE Engineer (Senior)**.
 * 4x **FE Engineer**.
 * 4x **FE Engineer (Senior)**.
+* 2x **Product Manager**.
 
 
 Share with your pro friends!  
